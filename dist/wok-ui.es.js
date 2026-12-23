@@ -2004,7 +2004,7 @@ class FormInput extends Module {
     if (elOrClass) {
       if (typeof elOrClass === "string") {
         super(document.createElement("div"));
-        this.el.classList.add(elOrClass);
+        addClassNames(this.el, elOrClass);
       } else {
         super(elOrClass);
       }
